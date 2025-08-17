@@ -1,5 +1,12 @@
 const express=require("express");
+//const connectDb = require("./DB/connectDb");
+
+require("dotenv").config();
+console.log("Loaded DB_URL:", process.env.DB_URL); // Debug line
 const connectDb = require("./DB/connectDb");
+
+connectDb();
+
 
 const app=express();
 const PORT= 4000;
